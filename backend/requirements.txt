@@ -1,0 +1,3 @@
+# TCM WebSocket 测试脚本依赖
+
+websockets>=12.0
